@@ -1,0 +1,9 @@
+[package]
+name = "iopp_rtp"
+version = "0.1.1"
+edition = "2021"
+license = "Apache-2.0"
+description = "RTP carriage: packet, control, buffered, seal ports, and host stream counters"
+
+[dependencies]
+iopp_core = { git = "https://github.com/iopp-kit/iopp_core.git", tag = "v0.1.1" }
